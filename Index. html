@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABC Driving School</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth}
+body{background:#f5f7fb;color:#333}
+
+header{background:#0d47a1;color:#fff;padding:15px 30px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000}
+nav a{color:#fff;margin:0 15px;text-decoration:none}
+.btn{background:#ffb300;color:#000;padding:10px 18px;border-radius:25px;text-decoration:none;font-weight:600}
+
+.hero{height:90vh;background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') center/cover no-repeat;display:flex;align-items:center;padding:50px;color:#fff}
+.hero h2{font-size:48px;margin-bottom:20px}
+
+section{padding:60px 30px}
+.container{max-width:1100px;margin:auto}
+
+.about{display:flex;gap:30px;align-items:center}
+.about img{width:100%;border-radius:15px}
+
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#fff;padding:20px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.1);transition:0.3s}
+.card:hover{transform:translateY(-8px)}
+
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.testimonial{background:#fff;padding:20px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.1)}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.gallery img{width:100%;border-radius:10px}
+
+.contact{background:#0d47a1;color:#fff;text-align:center}
+
+form input,form textarea{width:100%;padding:10px;margin:10px 0;border-radius:8px;border:none}
+
+footer{text-align:center;padding:20px;background:#002171;color:#fff}
+
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:12px 18px;border-radius:30px;text-decoration:none}
+
+@media(max-width:768px){.about{flex-direction:column}.hero h2{font-size:32px}}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ABC Driving School</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+<a href="#contact" class="btn">Get Started</a>
+</header>
+
+<section class="hero">
+<div>
+<h2>Learn to Drive with Confidence</h2>
+<a href="#contact" class="btn">Book Now</a>
+</div>
+</section>
+
+<section id="about">
+<div class="container about">
+<div>
+<h2>About Us</h2>
+<p>Trusted for 40+ years. We train safe, confident drivers with expert instructors.</p>
+</div>
+<img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537">
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<h2 style="text-align:center;margin-bottom:30px">Our Services</h2>
+<div class="services">
+<div class="card">Beginner Lessons</div>
+<div class="card">Advanced Driving</div>
+<div class="card">Weekend Classes</div>
+<div class="card">Defensive Driving</div>
+<div class="card">Test Preparation</div>
+<div class="card">Night Driving</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 style="text-align:center;margin-bottom:30px">Student Reviews</h2>
+<div class="testimonials">
+<div class="testimonial">⭐⭐⭐⭐⭐<br>Excellent training!</div>
+<div class="testimonial">⭐⭐⭐⭐⭐<br>Very friendly instructors</div>
+<div class="testimonial">⭐⭐⭐⭐⭐<br>Passed test easily!</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 style="text-align:center;margin-bottom:30px">Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+<img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c">
+<img src="https://images.unsplash.com/photo-1493238792000-8113da705763">
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="container">
+<h2>Contact Us</h2>
+<p>📍 Payyoli, Kozhikode, Kerala</p>
+<p>📞 +91 9447499630</p>
+<p>📧 abcmds.payyoli@gmail.com</p>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Message"></textarea>
+<button class="btn">Send Message</button>
+</form>
+
+<br>
+<a href="https://wa.me/919447499630" class="btn">Chat on WhatsApp</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 ABC Driving School</p>
+</footer>
+
+<a href="https://wa.me/919447499630" class="whatsapp">WhatsApp</a>
+
+</body>
+</html>
