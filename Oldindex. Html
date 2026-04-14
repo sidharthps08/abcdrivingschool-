@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ABC Driving School</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #004080;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    header p {
+      margin: 5px 0;
+    }
+
+    nav {
+      background: #0066cc;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+      height: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      font-size: 2em;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px #000;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-top: 40px;
+      margin-bottom: 20px;
+    }
+
+    .about, .services, .contact {
+      margin-bottom: 40px;
+    }
+
+    .about img,
+    .services img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-top: 20px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .services ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+
+    .instructor {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .instructor img {
+      border-radius: 50%;
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .whatsapp-button {
+      display: inline-block;
+      background-color: #25D366;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease;
+      margin-top: 10px;
+    }
+
+    .whatsapp-button:hover {
+      background-color: #1ebe5d;
+    }
+
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: #ffcc00;
+    }
+
+    .zoomable {
+      width: 10px; /* Start small */
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    .zoomable.shrink {
+      width: 10px; /* Zoom on click */
+    }
+
+    /* Zoom effect for images */
+    .zoomable:hover {
+      transform: scale(1.2); /* Slight zoom on hover */
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ABC Driving School</h1>
+    <p>Opposite Head Post Office, SBI building, Payyoli</p>
+    <p>Phone: +91 9447949630 | Email: abcmds.payyoli@gmail.com</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero">
+    Learn to Drive with Confidence
+  </div>
+
+  <div class="container">
+
+    <section id="about" class="about">
+      <h2 class="section-title">About Us</h2>
+      <p>ABC Driving School has been a trusted name in the Payyoli and Kozhikode region for over 40 years. We focus on road safety, confidence building, and driver awareness. With modern dual-control vehicles and certified instructors, we ensure top-quality training for learners of all ages.</p>
+      <img src="https://images.unsplash.com/photo-1605296867470-0d5b8b83573c?auto=format&fit=crop&w=1400&q=80" alt="Driving lesson in progress">
+    </section>
+
+    <section id="services" class="services">
+      <h2 class="section-title">Our Services</h2>
+      <ul>
+        <li>🟢 Beginner Driving Lessons (Manual & Automatic)</li>
+        <li>🟢 Advanced Driving Techniques</li>
+        <li>🟢 Daily & Weekend Classes</li>
+        <li>🟢 Defensive Driving Course</li>
+        <li>🟢 Road Test Preparation (Kerala MVD)</li>
+        <li>🟢 Night & Highway Driving Sessions</li>
+        <li>🟢 Special Sessions for Senior Citizens</li>
+        <li>🟢 Female-Friendly Training Options</li>
+        <li>🟢 Computer Training for Learner Licence</li>
+        <li>🟢 RTO Related Workes</li>
+      </ul>
+   
+    </section>
+
+    
+<section id="contact" class="contact">
+  <h2 class="section-title">Contact Us</h2>
+
+  <div class="contact-branch" style="margin-bottom: 30px;">
+    <h3>Main Office - Payyoli</h3>
+    <p>📍 <strong>Address:</strong> Opposite Head Post Office, SBI building, Payyoli, Kozhikode, Kerala</p>
+    <p>📞 <strong>Phone:</strong> <a href="tel:+919447949630">+91 9447949630</a></p>
+    <p>📧 <strong>Email:</strong> <a href="mailto:abcmds.payyoli@gmail.com">abcmds.payyoli@gmail.com</a></p>
+    <p>📸 <strong>Instagram:</strong> <a href="https://www.instagram.com/abcmdspayyoli?igsh=MXJ5Y2c2NXZhMGE5ag==" target="_blank">@abcmdspayyoli</a></p>
+    <p>💬 <strong>WhatsApp:</strong> <a class="whatsapp-button" href="https://wa.me/7559966331" target="_blank">Chat on WhatsApp</a></p>
+    
+    <div class="directions-link" style="margin-top: 10px;">
+      <h3>Get Directions</h3>
+      <a href="https://maps.google.com/?q=ABC+Driving+School+Payyoli" target="_blank" class="whatsapp-button">
+        Get Directions to Payyoli Branch
+      </a>
+    </div>
+  </div>
+
+  <hr style="border: 0; border-top: 1px solid #ccc; margin: 40px 0;">
+
+  <div class="sub-offices">
+    <h3 style="margin-bottom: 20px;">Our Sub-offices</h3>
+    
+    <div style="display: flex; gap: 30px; flex-wrap: wrap;">
+      
+      <div class="branch-item" style="flex: 1; min-width: 250px; border-left: 3px solid #eee; padding-left: 15px;">
+        <h4>Muyippoth</h4>
+        <p>📍 Address: [Insert Building Name/Street]</p>
+        <a href="https://www.google.com/maps/search/ABC+Driving+School+Muyippoth" target="_blank" style="text-decoration: none; color: #25D366; font-weight: bold;">
+          🗺️ Get Directions to Muyippoth
+        </a>
+      </div>
+
+      <div class="branch-item" style="flex: 1; min-width: 250px; border-left: 3px solid #eee; padding-left: 15px;">
+        <h4>Naduvannur</h4>
+        <p>📍 Address: [Insert Building Name/Street]</p>
+        <a href="https://www.google.com/maps/search/ABC+Driving+School+Naduvannur" target="_blank" style="text-decoration: none; color: #25D366; font-weight: bold;">
+          🗺️ Get Directions to Naduvannur
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+  </div>
+
+  <footer>
+    &copy; 2025 ABC Driving School. All rights reserved.
+  </footer>
+
+  <!-- Zoom toggle script -->
+  <script>
+    function toggleZoom(img) {
+      img.classList.toggle("shrink");
+    }
+  </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
